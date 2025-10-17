@@ -1,0 +1,6 @@
+- [x] Update Login.jsx: Change API URL from localhost:5000 to localhost:5002
+- [x] Update Register.jsx: Change API URL from localhost:5000 to localhost:5002
+- [x] Start backend server on port 5002
+- [ ] Start frontend development server
+- [ ] Test login functionality
+- [x] Add payment method (UPI and cash) to booking system
